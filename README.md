@@ -82,33 +82,17 @@ The platform simplifies fitness management through personalized workout plans, a
 
 # 🏗️ System Architecture
 
-Place your architecture diagram in:
+![System Architecture](docs/architecture.png)
 
-```text
-docs/architecture.png
-```
-
-Then display it:
-
-```md
-![Architecture](docs/architecture.png)
-```
+The following architecture illustrates the overall structure of the FitArabia platform, showing the interaction between users, the web application, the AI services, and the database.
 
 ---
 
 # 🔄 System Workflow
 
-Place your workflow diagram in:
+![System Workflow](docs/workflow.png)
 
-```text
-docs/workflow.png
-```
-
-Then display it:
-
-```md
-![Workflow](docs/workflow.png)
-```
+The workflow describes the complete lifecycle of a user within the platform, from authentication to role-based access and interaction with the AI-powered services.
 
 ---
 
